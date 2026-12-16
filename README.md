@@ -18,6 +18,10 @@ Con consultas sobre PostgreSQL conté los usuarios únicos por etapa del funnel.
 ## Power BI: dashboards
 
 Construí un Overview Ejecutivo y un Detalle de pedidos y productos, con filtros por fecha, categoría, país y tipo de pedido (Atípico/Normal).
+<img width="1541" height="912" alt="Captura de pantalla 2026-12-16 141058" src="https://github.com/user-attachments/assets/3697f6d1-e567-4f51-a1fe-9aacede5458d" />
+
+<img width="1542" height="911" alt="Captura de pantalla 2026-12-16 141129" src="https://github.com/user-attachments/assets/96610155-6825-4784-be92-c6b8dd5da4bf" />
+
 
 ## Medidas DAX
 - Cantidad_Promedio = AVERAGE(orders_clean[cantidad])
